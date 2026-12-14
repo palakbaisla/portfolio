@@ -4,7 +4,6 @@ A Streamlit portfolio presenting my background, experience, projects, skills, an
 
 ![Portfolio sections overview](docs/overview.svg)
 
-<p align="center"><img src="assets/pfp.jpg" width="180" alt="Portrait of Palak Baisla"></p>
 
 **Live site:** [portfolio-palakbaisla.streamlit.app](https://portfolio-palakbaisla.streamlit.app)
 
