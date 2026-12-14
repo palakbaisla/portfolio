@@ -1,50 +1,54 @@
-Palak Baisla | Portfolio
+# Palak Baisla | Portfolio
 
-Personal portfolio website showcasing my AI/ML and backend projects, research and background.
+A Streamlit portfolio presenting my background, experience, projects, skills, and education. The site is built as a compact single-page profile with links to my work and contact details.
 
-Live site: portfolio-palakbaisla.streamlit.app
+![Portfolio sections overview](docs/overview.svg)
 
-<!-- Add a screenshot of the homepage here, e.g. ![Portfolio preview](docs/preview.png) -->
-About me
+<p align="center"><img src="assets/pfp.jpg" width="180" alt="Portrait of Palak Baisla"></p>
 
-B.Tech CSE (AIML) student and founder of Klipso, an AI-powered video editing platform. I build LLM-powered features, retrieval systems and Python/FastAPI backends. I'm also the author of an IEEE Xplore paper on GNSS satellite clock bias prediction.
+**Live site:** [portfolio-palakbaisla.streamlit.app](https://portfolio-palakbaisla.streamlit.app)
 
-What's on the site
-<!-- Edit this list so it matches your actual pages and sections. -->
-About: background, education and skills
-Projects: Klipso, satellite clock bias prediction (IEEE paper), PPE detection, forest loss detection
-Research: published work and links
-Contact: email and social links
-Featured projects
-Project	Summary	Link
-Klipso	AI-powered hybrid video editing platform with 8 AI features (subtitles, summaries, audio enhancement and more)	Repo
-AlgoCock	Satellite clock bias prediction using GRU/LSTM, published on IEEE Xplore	Paper
-PPE Detection	YOLOv8 helmet, vest, glove, goggle and mask compliance monitoring with a supervisor dashboard	Repo
-Forest Loss Detection	U-Net segmentation of forest and deforested regions from satellite imagery	Repo
-Tech stack
-Python
-Streamlit
-<!-- Add any other libraries you used (e.g. Pillow, streamlit-lottie). -->
-Run locally
-<!-- Change the file name below if your main file isn't app.py. -->
-bash
-# Clone the repository
-git clone https://github.com/palakbaisla/<your-portfolio-repo>.git
-cd <your-portfolio-repo>
+## What the site includes
 
-# Install dependencies
-pip install -r requirements.txt
+- **Profile:** short introduction and contact links.
+- **Experience:** software and AI work at Klipso Technologies.
+- **Projects:** Klipso, PPE Detection, and AlgoCock satellite clock-bias prediction.
+- **Skills:** programming, AI/LLM, backend tools, and languages.
+- **Education and achievements:** university studies, certifications, and awards.
 
-# Start the app
+The project entries include links to their source or publication where available.
+
+## Run locally
+
+Requires Python 3. Install the dependency and start the Streamlit app:
+
+```bash
+git clone https://github.com/palakbaisla/portfolio.git
+cd portfolio
+python -m pip install -r requirements.txt
 streamlit run app.py
+```
 
-The app opens at http://localhost:8501.
+Then open the local address printed by Streamlit (usually `http://localhost:8501`). The profile image is loaded from `assets/pfp.jpg`; keep that file in place when running or deploying the app.
 
-Deployment
+## Deploy
 
-The site is deployed on Streamlit Community Cloud directly from this repository. Pushing to the main branch updates the live site automatically.
+The site is hosted on Streamlit Community Cloud. To deploy your own copy, connect the repository to Streamlit Community Cloud and set `app.py` as the entry point.
 
-Contact
-Email: palakbaisa80@gmail.com
-LinkedIn: linkedin.com/in/palakbaisla
-GitHub: github.com/palakbaisla
+## Project structure
+
+```text
+.
+├── app.py                 # Portfolio layout and content
+├── assets/
+│   └── pfp.jpg            # Profile image
+├── docs/
+│   └── overview.svg       # README overview graphic
+└── requirements.txt       # Streamlit dependency
+```
+
+## Contact
+
+- [GitHub](https://github.com/palakbaisla)
+- [LinkedIn](https://www.linkedin.com/in/palakbaisla)
+- [Email](mailto:palakbaisla80@gmail.com)
